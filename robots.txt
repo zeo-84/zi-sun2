@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+# No sensitive paths are intended for indexing; this is a static landing page.

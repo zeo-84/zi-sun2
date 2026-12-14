@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>زیسان - ZiSun Fashion | طراحی لباس سفارشی</title>
+  <meta name="description" content="زیسان - طراحی لباس سفارشی با سبک منحصربه‌فرد. لباس‌های مجلسی، روزمره و عروس با کیفیت بالا">
+  <meta name="author" content="ZiSun Fashion">
+  <meta name="keywords" content="????? ????,?????,???? ??????,???? ?????,?? ? ???,????? ??">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="dark light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#eaf3fb">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0e27">
+  <meta property="og:title" content="زیسان - ZiSun Fashion">
+  <meta property="og:description" content="طراحی لباس سفارشی با سبک منحصربه‌فرد">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f4d03f' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='5'/%3E%3Cline x1='12' y1='1' x2='12' y2='3'/%3E%3Cline x1='12' y1='21' x2='12' y2='23'/%3E%3Cline x1='4.22' y1='4.22' x2='5.64' y2='5.64'/%3E%3Cline x1='18.36' y1='18.36' x2='19.78' y2='19.78'/%3E%3Cline x1='1' y1='12' x2='3' y2='12'/%3E%3Cline x1='21' y1='12' x2='23' y2='12'/%3E%3Cline x1='4.22' y1='19.78' x2='5.64' y2='18.36'/%3E%3Cline x1='18.36' y1='5.64' x2='19.78' y2='4.22'/%3E%3C/svg%3E">
+
+  <link rel="preload" href="fonts/vazirmatn-arabic.woff2?v=mxndm7a7" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/vazirmatn-latin.woff2?v=mxndm7a7" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css?v=mxndm7a7">
+  <link rel="stylesheet" href="css/style.css?v=mxndm7a7">
+
+  <meta name="zisun-version" content="mxndm7a7">
+
+  <script>
+    /* بوت تم — قبل از رندر تا پرش رنگ نداشته باشیم */
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('zisun-theme');
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { /* حالت خصوصی مرورگر */ }
+    })();
+
+    /* بررسی خودکار نسخه: اگر دیپلوی جدیدی منتشر شده باشد، کش صفحه پاک و سایت تازه می‌شود */
+    (function () {
+      var meta = document.querySelector('meta[name="zisun-version"]');
+      var current = meta ? meta.getAttribute('content') : '';
+      if (!current || current.indexOf('__') === 0) return;
+      var busy = false;
+      function check() {
+        if (busy || document.hidden) return;
+        busy = true;
+        fetch('version.txt?t=' + Date.now(), { cache: 'no-store' })
+          .then(function (r) { return r.ok ? r.text() : ''; })
+          .then(function (text) {
+            var latest = (text || '').trim().split('\n')[0];
+            if (latest && latest !== current) {
+              var url = new URL(location.href);
+              if (url.searchParams.get('v') !== latest) {
+                url.searchParams.set('v', latest);
+                location.replace(url.toString());
+              }
+            }
+          })
+          .catch(function () {})
+          .then(function () { busy = false; });
+      }
+      window.addEventListener('load', check);
+      document.addEventListener('visibilitychange', check);
+    })();
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#products">پرش به محصولات</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ═══════════ لودر ═══════════ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <svg class="loader__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <circle cx="12" cy="12" r="5"></circle>
+      <g>
+        <line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+        <line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+      </g>
+    </svg>
+    <p class="loader__logo font-en" dir="ltr">ZiSun</p>
+    <div class="loader__progress"><div class="loader__bar" id="loaderBar"></div></div>
+    <p class="loader__tagline font-en" dir="ltr">Made for sunny souls</p>
+  </div>
+
+  <!-- ═══════════ هدر ═══════════ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <button class="brand" type="button" data-scrolltop aria-label="زیسان — بازگشت به بالا">
+        <span class="brand__logo media-slot" data-label="">
+          <img src="images/logo.webp?v=mxndm7a7" alt="لوگو زیسان" width="40" height="40">
+        </span>
+        <span class="brand__name font-en" dir="ltr">ZiSun</span>
+      </button>
+
+      <nav class="nav" aria-label="ناوبری اصلی">
+        <button class="nav__link is-active" type="button" data-target="home">خانه<span class="nav__underline"></span></button>
+        <button class="nav__link" type="button" data-target="connect">ارتباط<span class="nav__underline"></span></button>
+        <button class="nav__link" type="button" data-target="products">محصولات<span class="nav__underline"></span></button>
+        <button class="nav__link" type="button" data-target="zichat">زی‌چت<span class="nav__underline"></span></button>
+      </nav>
+
+      <div class="header__actions">
+        <div class="search" id="searchBox">
+          <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" class="search__input" id="searchInput" placeholder="جستجو..." aria-label="جستجوی محصولات" autocomplete="off">
+        </div>
+        <button class="icon-btn search-toggle" id="searchToggle" type="button" aria-label="جستجو" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="تغییر تم">
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main role="main">
+
+    <!-- ═══════════ هیرو ═══════════ -->
+    <section class="hero" id="home" aria-label="معرفی برند زیسان">
+      <div class="hero__sky" aria-hidden="true">
+        <div class="hero__nebula hero__nebula--a"></div>
+        <div class="hero__nebula hero__nebula--b"></div>
+        <div class="hero__sunglow"></div>
+        <div class="hero__stars" id="stars"></div>
+        <span class="hero__shooting-star"></span>
+        <div class="hero__cloud hero__cloud--1"></div>
+        <div class="hero__cloud hero__cloud--2"></div>
+        <div class="hero__cloud hero__cloud--3"></div>
+      </div>
+
+      <div class="container hero__content">
+        <h1 class="hero__title font-en" dir="ltr">
+          <span class="hero__word">Made</span>
+          <span class="hero__word">for</span>
+          <span class="hero__word hero__word--gold">sunny</span>
+          <span class="hero__word">souls</span>
+        </h1>
+        <div class="hero__divider" aria-hidden="true"></div>
+        <p class="hero__subtitle">طراحی لباس سفارشی با سبک منحصربه‌فرد</p>
+
+        <div class="hero__ctas">
+          <a class="btn btn--gold" href="#products">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+            دیدن محصولات
+          </a>
+          <button class="btn btn--ghost" type="button" data-open-chat>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            شروع گفتگو
+          </button>
+        </div>
+
+        <!-- اسلایدر کاورفلو -->
+        <div class="hero-slider" id="heroSlider" role="region" aria-roledescription="اسلایدشو" aria-label="اسلایدشو محصولات" tabindex="0">
+          <div class="hero-slider__viewport" id="sliderViewport">
+            <div class="hero-slider__track">
+            <figure class="hero-slide media-slot" data-name="کت جین" data-label="کت جین">
+              <img class="hero-slide__bg" src="images/s1.webp?v=mxndm7a7" alt="" aria-hidden="true" loading="eager">
+              <img class="hero-slide__img" src="images/s1.webp?v=mxndm7a7" alt="کت جین" draggable="false">
+            </figure>
+            <figure class="hero-slide media-slot" data-name="وست و شلوار" data-label="وست و شلوار">
+              <img class="hero-slide__bg" src="images/s2.webp?v=mxndm7a7" alt="" aria-hidden="true" loading="lazy">
+              <img class="hero-slide__img" src="images/s2.webp?v=mxndm7a7" alt="وست و شلوار" draggable="false" loading="lazy">
+            </figure>
+            <figure class="hero-slide media-slot" data-name="پیراهن تابستانه" data-label="پیراهن تابستانه">
+              <img class="hero-slide__bg" src="images/s3.webp?v=mxndm7a7" alt="" aria-hidden="true" loading="lazy">
+              <img class="hero-slide__img" src="images/s3.webp?v=mxndm7a7" alt="پیراهن تابستانه" draggable="false" loading="lazy">
+            </figure>
+            <figure class="hero-slide media-slot" data-name="شومیز مانتویی" data-label="شومیز مانتویی">
+              <img class="hero-slide__bg" src="images/s4.webp?v=mxndm7a7" alt="" aria-hidden="true" loading="lazy">
+              <img class="hero-slide__img" src="images/s4.webp?v=mxndm7a7" alt="شومیز مانتویی" draggable="false" loading="lazy">
+            </figure>
+            <figure class="hero-slide media-slot" data-name="وست عروسکی" data-label="وست عروسکی">
+              <img class="hero-slide__bg" src="images/s5.webp?v=mxndm7a7" alt="" aria-hidden="true" loading="lazy">
+              <img class="hero-slide__img" src="images/s5.webp?v=mxndm7a7" alt="وست عروسکی" draggable="false" loading="lazy">
+            </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__scrollhint" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ارتباط ═══════════ -->
+    <section class="connect section" id="connect" aria-label="راه‌های ارتباطی">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 class="section-heading__title">ارتباط با زیسان</h2>
+          <div class="section-heading__divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="connect__row" role="list">
+          <div class="reveal" role="listitem" style="--d:.0s">
+            <a href="https://t.me/ziiisun" target="_blank" rel="noopener noreferrer" class="connect__link connect__link--telegram magnetic" aria-label="تلگرام زیسان">
+              <span class="connect__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </span>
+              <span class="connect__tooltip" aria-hidden="true">تلگرام</span>
+            </a>
+          </div>
+          <div class="reveal" role="listitem" style="--d:.08s">
+            <a href="https://instagram.com/ziii.sun" target="_blank" rel="noopener noreferrer" class="connect__link connect__link--instagram magnetic" aria-label="اینستاگرام زیسان">
+              <span class="connect__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg>
+              </span>
+              <span class="connect__tooltip" aria-hidden="true">اینستاگرام</span>
+            </a>
+          </div>
+          <div class="reveal" role="listitem" style="--d:.16s">
+            <a href="sms:+989929185417" class="connect__link connect__link--sms magnetic" aria-label="پیامک به زیسان">
+              <span class="connect__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><circle cx="8.5" cy="10" r=".8" fill="currentColor" stroke="none"></circle><circle cx="12" cy="10" r=".8" fill="currentColor" stroke="none"></circle><circle cx="15.5" cy="10" r=".8" fill="currentColor" stroke="none"></circle></svg>
+              </span>
+              <span class="connect__tooltip" aria-hidden="true">پیامک</span>
+            </a>
+          </div>
+          <div class="reveal" role="listitem" style="--d:.24s">
+            <a href="tel:+989929185417" class="connect__link connect__link--phone magnetic" aria-label="تماس با زیسان">
+              <span class="connect__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </span>
+              <span class="connect__tooltip" aria-hidden="true">تماس</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ محصولات ═══════════ -->
+    <section class="products section" id="products" aria-label="لیست محصولات">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 class="section-heading__title">لیست محصولات</h2>
+          <div class="section-heading__divider" aria-hidden="true"></div>
+          <p class="section-heading__subtitle">جدیدترین طراحی‌های زیسان</p>
+        </div>
+
+        <!-- کارت‌های محصول از js/products.js ساخته می‌شوند -->
+        <div class="products__grid" id="productsGrid"></div>
+
+        <div class="products__empty" id="productsEmpty" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <p>چیزی پیدا نشد!</p>
+          <span>یه اسم دیگه رو امتحان کن، مثلاً «وست» یا «دامن»</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ زی‌چت ═══════════ -->
+    <section class="zichat section" id="zichat" aria-label="زی‌چت دستیار هوشمند">
+      <div class="zichat__sparkles" aria-hidden="true">
+        <span class="zichat__sparkle zichat__sparkle--1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.6 4.8 2.4 7.4 8 8-5.6.6-7.4 3.2-8 8-.6-4.8-2.4-7.4-8-8 5.6-.6 7.4-3.2 8-8z"></path></svg></span>
+        <span class="zichat__sparkle zichat__sparkle--2"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.6 4.8 2.4 7.4 8 8-5.6.6-7.4 3.2-8 8-.6-4.8-2.4-7.4-8-8 5.6-.6 7.4-3.2 8-8z"></path></svg></span>
+        <span class="zichat__sparkle zichat__sparkle--3"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.6 4.8 2.4 7.4 8 8-5.6.6-7.4 3.2-8 8-.6-4.8-2.4-7.4-8-8 5.6-.6 7.4-3.2 8-8z"></path></svg></span>
+      </div>
+
+      <div class="container zichat__stage reveal">
+        <div class="zichat__character">
+          <div class="zichat__bubble" aria-live="polite">
+            <p class="zichat__typing" id="robotTyping"></p>
+            <span class="zichat__cursor" aria-hidden="true">|</span>
+          </div>
+
+          <button class="robot zichat__robot" id="robotMain" type="button" data-open-chat aria-label="باز کردن چت با زی‌چت">
+            <span class="robot__antenna" aria-hidden="true"><span class="robot__ball"></span></span>
+            <span class="robot__eyes" aria-hidden="true">
+              <span class="robot__eye"><span class="robot__pupil"></span></span>
+              <span class="robot__eye"><span class="robot__pupil"></span></span>
+            </span>
+            <span class="robot__cheek robot__cheek--l" aria-hidden="true"></span>
+            <span class="robot__cheek robot__cheek--r" aria-hidden="true"></span>
+            <span class="robot__mouth" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <h3 class="zichat__title">زی‌چت - دستیار هوشمند زیسان</h3>
+        <p class="zichat__subtitle">هر سوالی داری، از من بپرس!</p>
+
+        <button class="zichat__cta" type="button" data-open-chat>
+          <span class="zichat__cta-pulse" aria-hidden="true"></span>
+          <span class="zichat__cta-shine" aria-hidden="true"></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+          <span>شروع گفتگو</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ فوتر ═══════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner reveal">
+      <button class="brand brand--footer" type="button" data-scrolltop aria-label="بازگشت به بالا">
+        <span class="brand__logo media-slot" data-label="">
+          <img src="images/logo.webp?v=mxndm7a7" alt="لوگو زیسان" width="46" height="46" loading="lazy">
+        </span>
+        <span class="brand__name font-en" dir="ltr">ZiSun</span>
+      </button>
+      <p class="footer__tagline font-en" dir="ltr">Made for sunny souls</p>
+      <p class="footer__desc">طراحی لباس سفارشی با سبک منحصربه‌فرد</p>
+
+      <div class="footer__socials">
+        <a href="https://t.me/ziiisun" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="تلگرام زیسان">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+        </a>
+        <a href="https://instagram.com/ziii.sun" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="اینستاگرام زیسان">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg>
+        </a>
+        <a href="sms:+989929185417" class="footer__social" aria-label="پیامک به زیسان">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+        </a>
+        <a href="tel:+989929185417" class="footer__social" aria-label="تماس با زیسان">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        </a>
+      </div>
+
+      <p class="footer__copy">© <span id="year">2026</span> <span class="font-en" dir="ltr">ZiSun Fashion</span> — تمامی حقوق محفوظ است</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════ نویگیشن پایین (موبایل) ═══════════ -->
+  <nav class="bottom-nav" aria-label="ناوبری موبایل">
+    <button class="bottom-nav__item is-active" type="button" data-target="home" aria-current="page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+      <span class="bottom-nav__label">خانه</span>
+      <span class="bottom-nav__dot" aria-hidden="true"></span>
+    </button>
+    <button class="bottom-nav__item bottom-nav__item--zichat" type="button" data-open-chat aria-label="زی‌چت">
+      <span class="bottom-nav__fab">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3.5"></rect><line x1="12" y1="8" x2="12" y2="4.5"></line><circle cx="12" cy="3.4" r="1.1"></circle><circle cx="9.4" cy="13" r="1" fill="currentColor" stroke="none"></circle><circle cx="14.6" cy="13" r="1" fill="currentColor" stroke="none"></circle><path d="M9.5 16.2c.8.7 4.2.7 5 0"></path></svg>
+      </span>
+      <span class="bottom-nav__label">زی‌چت</span>
+    </button>
+    <button class="bottom-nav__item" type="button" data-target="products">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+      <span class="bottom-nav__label">محصولات</span>
+      <span class="bottom-nav__dot" aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════ پنجره چت ═══════════ -->
+  <div class="chat" id="chatModal" role="dialog" aria-modal="true" aria-label="گفتگو با زی‌چت" hidden>
+    <div class="chat__backdrop" data-close-chat></div>
+    <div class="chat__window">
+      <header class="chat__header">
+        <span class="chat__avatar" aria-hidden="true">
+          <span class="robot robot--mini">
+            <span class="robot__antenna"><span class="robot__ball"></span></span>
+            <span class="robot__eyes">
+              <span class="robot__eye"><span class="robot__pupil"></span></span>
+              <span class="robot__eye"><span class="robot__pupil"></span></span>
+            </span>
+            <span class="robot__cheek robot__cheek--l"></span>
+            <span class="robot__cheek robot__cheek--r"></span>
+            <span class="robot__mouth"></span>
+          </span>
+        </span>
+        <div class="chat__meta">
+          <p class="chat__name">زی‌چت</p>
+          <p class="chat__status"><span class="chat__status-dot" aria-hidden="true"></span>همیشه آنلاین</p>
+        </div>
+        <button class="icon-btn chat__close" type="button" data-close-chat aria-label="بستن گفتگو">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </header>
+
+      <div class="chat__messages" id="chatMessages" aria-live="polite"></div>
+
+      <div class="chat__chips" id="chatChips">
+        <button class="chat__chip" type="button">محصولاتتون چیه؟</button>
+        <button class="chat__chip" type="button">چطور سفارش بدم؟</button>
+        <button class="chat__chip" type="button">قیمت‌ها چطوره؟</button>
+        <button class="chat__chip" type="button">راه‌های ارتباطی</button>
+      </div>
+
+      <form class="chat__form" id="chatForm">
+        <input class="chat__input" id="chatInput" type="text" placeholder="پیامت رو بنویس..." autocomplete="off" aria-label="متن پیام">
+        <button class="chat__send" type="submit" aria-label="ارسال پیام">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <noscript>
+    <style>
+      .loader, .hero__scrollhint { display: none !important; }
+      .hero__word, .hero__divider, .hero__subtitle, .hero__ctas, .hero-slider,
+      .reveal, .header, .bottom-nav { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+
+  <script src="js/products.js?v=mxndm7a7"></script>
+  <script src="js/main.js?v=mxndm7a7"></script>
+</body>
+</html>
